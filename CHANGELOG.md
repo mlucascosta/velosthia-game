@@ -15,7 +15,7 @@ Primeira versão pública.
 - Mapa do mundo, inventário, diário de missões, bestiário e ajuda dentro do jogo.
 - Trilha, ambiente e efeitos sonoros.
 - Teclado, mouse e controle.
-- Pacotes para Windows e Linux. O de macOS entra na mesma versão assim que for feito.
+- Pacotes para Windows, Linux e macOS (Apple Silicon).
 - Relato de erro gravado em disco quando o jogo fecha sozinho.
 
 ### Problemas conhecidos

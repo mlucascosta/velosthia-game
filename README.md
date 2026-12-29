@@ -15,9 +15,7 @@ Os arquivos ficam em [Releases](https://github.com/mlucascosta/velosthia-game/re
 | Sistema | Arquivo | Como instalar |
 | --- | --- | --- |
 | Windows 10 ou 11, 64 bits | `…-windows-x86_64-instalador.exe` | Abra e siga os passos. Não pede administrador. |
-| Windows, sem instalar | `…-windows-x86_64.zip` | Extraia a pasta e abra `Velosthia.exe`. |
-| Linux, 64 bits | `…-linux-x86_64.AppImage` | `chmod +x` no arquivo e abra. |
-| Linux, em pasta | `…-linux-x86_64.tar.gz` | Extraia e rode `./Velosthia`. |
+| Linux, 64 bits | `…-linux-x86_64.AppImage` | `chmod +x` no arquivo e abra. Sem FUSE, rode com `--appimage-extract-and-run`. |
 | macOS 11 ou mais novo, Apple Silicon | `…-macos.dmg` | Arraste o Velosthia para Aplicativos. |
 
 Se o arquivo do seu sistema não está na lista da versão, ele ainda não foi feito.
