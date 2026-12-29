@@ -32,11 +32,11 @@ só por esta página e confira o arquivo com o `SHA256SUMS.txt` da versão.
 
 ### O que o computador precisa ter
 
-- 8 GB de memória e cerca de 2 GB livres em disco;
+- 4 GB de memória (o jogo usa até cerca de 2 GB) e 1 GB livre em disco depois de instalado;
 - placa de vídeo com Vulkan, DirectX 12 ou Metal;
 - no Linux, os drivers de Vulkan (`mesa-vulkan-drivers` ou os da NVIDIA) e ALSA para o som.
 
-São estimativas: se rodar ou deixar de rodar no seu, conte numa issue.
+Se rodar ou deixar de rodar no seu, conte numa issue.
 
 ## Jogar
 
