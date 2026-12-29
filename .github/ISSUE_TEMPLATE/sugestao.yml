@@ -1,0 +1,14 @@
+name: Sugestão
+description: Uma ideia para melhorar o jogo
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problema
+    attributes:
+      label: O que incomoda ou falta hoje?
+    validations:
+      required: true
+  - type: textarea
+    id: ideia
+    attributes:
+      label: Como poderia ser?

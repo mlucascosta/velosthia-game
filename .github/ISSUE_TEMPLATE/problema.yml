@@ -1,0 +1,43 @@
+name: Problema
+description: Algo quebrou, travou ou não faz sentido
+labels: [bug]
+body:
+  - type: textarea
+    id: que
+    attributes:
+      label: O que aconteceu?
+      description: Conte o que você fez, o que esperava e o que viu. Uma imagem ajuda.
+    validations:
+      required: true
+  - type: input
+    id: onde
+    attributes:
+      label: Onde no jogo?
+      placeholder: "Mapa, missão, luta ou janela; ofício e nível"
+  - type: input
+    id: versao
+    attributes:
+      label: Versão
+      description: Aparece na tela de título.
+      placeholder: 0.0.1-alpha
+    validations:
+      required: true
+  - type: dropdown
+    id: sistema
+    attributes:
+      label: Sistema
+      options: [Windows, macOS, Linux]
+    validations:
+      required: true
+  - type: input
+    id: maquina
+    attributes:
+      label: Computador
+      placeholder: "Processador, memória e placa de vídeo"
+  - type: textarea
+    id: relato
+    attributes:
+      label: Relato de erro e partida
+      description: >-
+        Se o jogo fechou sozinho, arraste para cá o relato-de-erro.txt da pasta da partida salva. O arquivo da partida
+        (comprimido em .zip) também ajuda. O README diz onde fica a pasta.
